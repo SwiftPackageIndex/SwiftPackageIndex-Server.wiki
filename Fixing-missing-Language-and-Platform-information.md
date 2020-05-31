@@ -1,1 +1,0 @@
-This page describes how to fix missing language and platform information on your package index page.
