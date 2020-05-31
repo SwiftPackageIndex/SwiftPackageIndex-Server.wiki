@@ -1,6 +1,6 @@
 ## How do I define Language and Platform information?
 
-The more metadata the Swift Package Index knows about your package, the better we can represent it to people looking for packages. 
+The more metadata the Swift Package Index knows about your package, the better we can present it to people looking for packages. 
 
 Does your package listing currently show this?
 
@@ -10,7 +10,7 @@ Two critical pieces of metadata are the **supported Swift language versions** an
 
 ## Providing Swift language version metadata
 
-Define the versions of Swift that your package is compatible with by setting the [`swiftLanguageVersions`](https://developer.apple.com/documentation/swift_packages/package/3197887-swiftlanguageversions) property in your package manifest. This property is an array of [`SwiftVersion`](https://developer.apple.com/documentation/swift_packages/swiftversion) enums:
+Define the versions of Swift that your package is compatible with by setting the [`swiftLanguageVersions`](https://developer.apple.com/documentation/swift_packages/package/3197887-swiftlanguageversions) property in your package manifest, `Package.swift`. This property is an array of [`SwiftVersion`](https://developer.apple.com/documentation/swift_packages/swiftversion) enums:
 
 ```swift
 swiftLanguageVersions: [.v4, .v4_2, .v5]
